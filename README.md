@@ -43,7 +43,7 @@
 
 ### 🖥️ System Info
 
-<img src="./neofetch.svg?v=cf3f9c2" alt="neofetch" width="100%"/>
+<img src="./neofetch.svg?v=fff0fa0" alt="neofetch" width="100%"/>
 
 <br/>
 
